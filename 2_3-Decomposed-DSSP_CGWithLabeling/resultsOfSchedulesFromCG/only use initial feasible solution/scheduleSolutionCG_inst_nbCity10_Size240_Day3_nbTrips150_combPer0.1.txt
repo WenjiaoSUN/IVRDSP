@@ -1,0 +1,52 @@
+//instance 10 nbCities:10; nbDepots:3; size:240 240;nbTrips:150;nbCombinedTrips0;planningHorizon:0-4320;maxDriving:540;maxWorking:720;
+//nbNodes 158, nbArcs: 668, maxPerCombined: 0.1, nbDriverAvailable: 53; 
+//The minimum cost is: 187218.0// The elapsed time is: 13.85 sec
+//Schedules: driver idDriver idDepot indexStarting tripWithWorkingStatus indexEnding 
+Driver 0 0 150 0 true 1 true 153
+Driver 1 2 152 2 true 3 true 4 true 155
+Driver 2 1 151 11 true 12 true 13 true 14 true 154
+Driver 3 2 152 15 true 16 true 17 true 155
+Driver 4 2 152 18 true 19 true 20 true 21 true 155
+Driver 5 2 152 22 true 23 true 24 true 155
+Driver 6 1 151 25 true 26 true 154
+Driver 7 0 150 27 true 28 true 153
+Driver 8 2 152 29 true 30 true 31 true 155
+Driver 9 2 152 42 true 43 true 44 true 155
+Driver 10 0 150 45 true 46 true 153
+Driver 11 2 152 47 true 48 true 49 true 155
+Driver 12 0 150 50 true 51 true 52 true 153
+Driver 13 1 151 57 true 58 true 59 true 60 true 154
+Driver 14 0 150 67 true 68 true 153
+Driver 15 2 152 69 true 70 true 71 true 155
+Driver 16 0 150 72 true 73 true 153
+Driver 17 1 151 74 true 75 true 76 true 154
+Driver 18 0 150 77 true 78 true 153
+Driver 19 2 152 79 true 80 true 81 true 155
+Driver 20 2 152 82 true 83 true 84 true 85 true 155
+Driver 21 2 152 86 true 87 true 88 true 155
+Driver 22 0 150 89 true 90 true 91 true 153
+Driver 23 0 150 96 true 97 true 98 true 153
+Driver 24 0 150 99 true 100 true 101 true 153
+Driver 25 2 152 102 true 103 true 104 true 155
+Driver 26 1 151 110 true 111 true 112 true 154
+Driver 27 0 150 113 true 114 true 153
+Driver 28 2 152 115 true 116 true 117 true 155
+Driver 29 0 150 118 true 119 true 153
+Driver 30 0 150 120 true 121 true 153
+Driver 31 2 152 122 true 123 true 124 true 155
+Driver 32 2 152 125 true 126 true 127 true 155
+Driver 33 2 152 128 true 129 true 130 true 155
+Driver 34 0 150 131 true 132 true 153
+Driver 35 0 150 133 true 134 true 135 true 136 true 153
+Driver 36 1 151 137 true 138 true 139 true 154
+Driver 37 2 152 148 true 149 true 155
+Driver 38 1 151 143 true 144 true 145 true 61 true 94 true 95 true 154
+Driver 39 1 151 92 true 93 true 62 true 63 true 154
+Driver 40 2 152 8 true 9 true 10 true 32 true 33 true 34 true 155
+Driver 41 1 151 37 true 38 true 39 true 140 true 141 true 142 true 154
+Driver 42 2 152 53 true 54 true 55 true 56 true 64 true 65 true 66 true 155
+Driver 43 2 152 146 true 147 true 5 true 6 true 7 true 155
+Driver 44 2 152 105 true 106 true 107 true 108 true 109 true 155
+Driver 45 0 150 35 true 36 true 40 true 41 true 153
+
+

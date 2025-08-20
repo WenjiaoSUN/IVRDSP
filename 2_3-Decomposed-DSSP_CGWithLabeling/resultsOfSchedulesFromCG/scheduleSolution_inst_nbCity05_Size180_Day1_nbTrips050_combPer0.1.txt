@@ -1,0 +1,15 @@
+//instance 3 nbCities:5; nbDepots:2; size:180 180;nbTrips:50;nbCombinedTrips1;planningHorizon:0-1440;maxDriving:540;maxWorking:720;
+//nbNodes 56, nbArcs: 285, maxPerCombined: 0.1, nbDriverAvailable: 14, solution gap: 0.0; 
+//The final integer value is: 37578.0//The elapsed time is: 0.0 sec//Total time in milli second of labeling algorithm solving pricing problem: 0.0 milli sec//Total time in milli second of labeling algorithm solving pricing problem: 213.0 milli sec
+//Schedules: driver idDriver idDepot indexStarting tripWithWorkingStatus indexEnding 
+driver 0 0 50 8 true 9 true 5 true 6 true 7 true 52
+driver 1 1 51 0 true 1 true 2 true 3 true 14 true 15 true 29 true 30 true 31 true 32 true 53
+driver 2 0 50 26 true 27 true 28 true 11 true 12 true 48 true 49 true 52
+driver 3 0 50 22 true 23 true 24 true 25 true 36 true 37 true 38 true 39 true 52
+driver 4 0 50 4 true 10 true 11 false 12 false 16 true 17 true 52
+driver 5 0 50 18 true 19 true 20 true 21 true 52
+driver 6 1 51 40 true 41 true 42 true 43 true 53
+driver 7 1 51 44 true 45 true 46 true 47 true 53
+driver 8 1 51 33 true 34 true 35 true 13 true 5 false 53
+
+

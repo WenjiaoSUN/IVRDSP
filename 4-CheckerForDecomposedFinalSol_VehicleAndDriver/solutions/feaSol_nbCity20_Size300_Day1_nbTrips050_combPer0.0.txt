@@ -1,0 +1,27 @@
+//Here is the changeover for driver idOfDriver idOfShift idOfFirst(or idOfSecond)Trip
+//Here are the total idle time per driver: 128.2
+//Here are the cost 
+The total cost is 1066922
+The cost for idle time is 26922
+The cost for driver ChangOver is 0
+// Here is one feasible solution for the vehicles and drivers routes (same as vehicle) planning   idOfDepot  indexOfDepotAsStartingPoint  idOfTrip  indexOfDepotAsEndingPoint
+vehicle 0 3 53 0 1 2 3 57
+vehicle 1 3 53 4 5 6 7 8 57
+vehicle 2 0 50 9 10 11 12 54
+vehicle 3 2 52 13 14 15 16 17 56
+vehicle 4 2 52 18 19 20 21 22 23 56
+vehicle 5 2 52 24 25 26 27 28 56
+vehicle 6 0 50 29 30 31 32 33 34 54
+vehicle 7 3 53 35 36 37 38 39 40 57
+vehicle 8 1 51 41 42 43 44 45 46 47 55
+vehicle 9 2 52 48 49 56
+driver 0 3 53 0 1 2 3 57
+driver 1 3 53 4 5 6 7 8 57
+driver 2 0 50 9 10 11 12 54
+driver 3 2 52 13 14 15 16 17 56
+driver 4 2 52 18 19 20 21 22 23 56
+driver 5 2 52 24 25 26 27 28 56
+driver 6 0 50 29 30 31 32 33 34 54
+driver 7 3 53 35 36 37 38 39 40 57
+driver 8 1 51 41 42 43 44 45 46 47 55
+driver 9 2 52 48 49 56

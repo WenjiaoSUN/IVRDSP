@@ -1,0 +1,5 @@
+name,wheSolFeasible,costInfile,costCalculate,wheCostSame
+nbCities:5; nbDepots:2; size:180 180;nbTrips:300;nbCombinedTrips0;planningHorizon:0-1440;maxDriving:540;maxWorking:720,TRUE,3947218,3947218,TRUE
+nbCities:5; nbDepots:2; size:180 180;nbTrips:300;nbCombinedTrips9;planningHorizon:0-1440;maxDriving:540;maxWorking:720,TRUE,3481233,3481233,TRUE
+nbCities:5; nbDepots:2; size:180 180;nbTrips:300;nbCombinedTrips24;planningHorizon:0-1440;maxDriving:540;maxWorking:720,TRUE,3903313,3903313,TRUE
+nbCities:5; nbDepots:2; size:180 180;nbTrips:300;nbCombinedTrips45;planningHorizon:0-1440;maxDriving:540;maxWorking:720,TRUE,5139193,5139193,TRUE

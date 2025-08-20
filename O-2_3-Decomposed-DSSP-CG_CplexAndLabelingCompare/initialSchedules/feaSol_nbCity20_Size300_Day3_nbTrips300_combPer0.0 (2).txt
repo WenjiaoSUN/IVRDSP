@@ -1,0 +1,89 @@
+//instance 40 nbCities:20; nbDepots:4; size:300 300;nbTrips:300;nbCombinedTrips0;planningHorizon:0-4320;maxDriving:540;maxWorking:720;
+//nbNodes 310, nbArcs: 1530, maxPerCombined: 0.0, nbDriverAvailable: 102; 
+//The final integer value is: 338651.0// The elapsed time is: 46.0 sec
+//Schedules: driver idDriver idDepot indexStarting tripWithWorkingStatus indexEnding 
+driver 0 1 301 8 true 9 true 10 true 305
+driver 1 2 302 11 true 12 true 13 true 306
+driver 2 2 302 19 true 20 true 21 true 306
+driver 3 2 302 35 true 36 true 37 true 306
+driver 4 0 300 61 true 62 true 63 true 304
+driver 5 1 301 64 true 65 true 305
+driver 6 3 303 69 true 70 true 71 true 72 true 307
+driver 7 3 303 73 true 74 true 75 true 307
+driver 8 1 301 76 true 77 true 78 true 79 true 305
+driver 9 0 300 117 true 118 true 119 true 120 true 304
+driver 10 0 300 121 true 122 true 123 true 304
+driver 11 3 303 124 true 125 true 126 true 127 true 307
+driver 12 2 302 128 true 129 true 306
+driver 13 1 301 143 true 144 true 305
+driver 14 1 301 167 true 168 true 305
+driver 15 3 303 171 true 172 true 173 true 174 true 307
+driver 16 1 301 217 true 218 true 305
+driver 17 2 302 239 true 240 true 241 true 306
+driver 18 3 303 249 true 250 true 251 true 252 true 307
+driver 19 2 302 253 true 254 true 255 true 306
+driver 20 0 300 264 true 265 true 266 true 304
+driver 21 1 301 269 true 270 true 305
+driver 22 0 300 271 true 272 true 304
+driver 23 2 302 276 true 277 true 278 true 279 true 306
+driver 24 2 302 280 true 281 true 282 true 306
+driver 25 1 301 295 true 296 true 297 true 305
+driver 26 2 302 0 true 1 true 2 true 288 true 88 true 306
+driver 27 1 301 14 true 15 true 177 true 178 true 179 true 305
+driver 28 3 303 16 true 17 true 18 true 307
+driver 29 2 302 22 true 23 true 24 true 25 true 306
+driver 30 2 302 26 true 27 true 28 true 209 true 210 true 306
+driver 31 0 300 29 true 30 true 304
+driver 32 2 302 41 true 42 true 180 true 181 true 182 true 306
+driver 33 2 302 46 true 47 true 48 true 306
+driver 34 3 303 49 true 50 true 51 true 307
+driver 35 3 303 52 true 53 true 54 true 307
+driver 36 1 301 55 true 56 true 305
+driver 37 2 302 57 true 58 true 59 true 60 true 306
+driver 38 2 302 66 true 67 true 68 true 306
+driver 39 1 301 83 true 84 true 85 true 305
+driver 40 3 303 89 true 90 true 91 true 307
+driver 41 1 301 92 true 93 true 94 true 305
+driver 42 2 302 95 true 96 true 97 true 98 true 306
+driver 43 1 301 99 true 100 true 114 true 115 true 116 true 305
+driver 44 0 300 101 true 102 true 298 true 299 true 304
+driver 45 2 302 106 true 107 true 108 true 306
+driver 46 2 302 111 true 112 true 113 true 306
+driver 47 0 300 135 true 136 true 137 true 304
+driver 48 2 302 140 true 141 true 142 true 306
+driver 49 2 302 145 true 146 true 147 true 148 true 306
+driver 50 0 300 149 true 150 true 151 true 304
+driver 51 1 301 158 true 159 true 160 true 161 true 305
+driver 52 3 303 165 true 166 true 307
+driver 53 2 302 169 true 170 true 306
+driver 54 2 302 175 true 176 true 306
+driver 55 3 303 190 true 191 true 192 true 307
+driver 56 2 302 193 true 194 true 195 true 306
+driver 57 1 301 196 true 197 true 305
+driver 58 3 303 206 true 207 true 208 true 307
+driver 59 3 303 211 true 212 true 213 true 307
+driver 60 1 301 219 true 220 true 305
+driver 61 2 302 225 true 226 true 227 true 228 true 306
+driver 62 3 303 229 true 230 true 231 true 138 true 139 true 307
+driver 63 3 303 232 true 233 true 234 true 235 true 307
+driver 64 3 303 236 true 237 true 238 true 307
+driver 65 3 303 242 true 243 true 244 true 307
+driver 66 0 300 256 true 257 true 258 true 304
+driver 67 2 302 261 true 262 true 263 true 306
+driver 68 0 300 267 true 268 true 80 true 81 true 82 true 304
+driver 69 3 303 273 true 274 true 275 true 307
+driver 70 1 301 283 true 284 true 259 true 260 true 305
+driver 71 0 300 202 true 203 false 204 false 205 false 109 false 110 true 304
+driver 72 3 303 155 true 156 true 157 true 43 true 44 true 45 true 307
+driver 73 1 301 130 true 131 true 31 true 32 true 33 true 34 true 305
+driver 74 0 300 38 true 39 true 40 true 285 true 286 true 287 true 304
+driver 75 0 300 202 false 203 true 204 true 205 true 187 true 188 true 189 true 304
+driver 76 3 303 245 true 246 true 247 true 248 true 6 true 7 true 307
+driver 77 3 303 103 true 104 true 105 true 214 true 215 true 216 true 307
+driver 78 0 300 109 true 110 false 3 true 4 true 5 true 304
+driver 79 2 302 86 true 87 true 289 true 290 true 291 true 162 true 163 true 164 true 306
+driver 80 3 303 183 true 184 true 185 true 186 true 221 true 222 true 223 true 224 true 307
+driver 81 2 302 152 true 153 true 154 true 292 true 293 true 294 true 306
+driver 82 1 301 198 true 199 true 200 true 201 true 132 true 133 true 134 true 305
+
+

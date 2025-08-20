@@ -1,0 +1,19 @@
+//Here for varDriving  idOfDriver idOfDepot indexDepotAsStartPoint idOfTrip whetherDrive    indexDepotAsEndPoint
+driver 0 2 52 0 true 1 true 2 true 56
+driver 1 0 50 3 true 4 true 5 true 54
+driver 2 3 53 6 true 7 true 57
+driver 3 1 51 8 true 9 true 10 true 55
+driver 4 2 52 11 true 12 true 13 true 56
+driver 5 1 51 14 true 15 true 55
+driver 6 3 53 16 true 17 true 18 true 57
+driver 7 2 52 19 true 20 true 21 true 56
+driver 8 2 52 22 true 23 true 24 true 25 true 56
+driver 9 2 52 26 true 27 true 28 true 56
+driver 10 0 50 29 true 30 true 54
+driver 11 1 51 31 true 32 true 33 true 34 true 55
+driver 12 2 52 35 true 36 true 37 true 56
+driver 13 0 50 38 true 39 true 40 true 54
+driver 14 2 52 41 true 42 true 56
+driver 15 3 53 43 true 44 true 45 true 57
+driver 16 2 52 46 true 47 true 56
+driver 17 1 51 48 true 49 true 55

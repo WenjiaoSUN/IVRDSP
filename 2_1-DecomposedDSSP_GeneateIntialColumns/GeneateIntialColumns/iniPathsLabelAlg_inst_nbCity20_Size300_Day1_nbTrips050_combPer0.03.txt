@@ -1,0 +1,40 @@
+//DriverScheduling solution from column generation: idOfDriver idOfDepot indexStartingDepot List<TripWithWorkingStatus> indexEndingDepot
+driver 0 3 53 0 true 34 true 57
+driver 1 3 53 0 false 34 true 57
+driver 2 3 53 0 true 34 true 35 true 36 true 57
+driver 3 3 53 0 false 34 true 35 true 36 true 57
+driver 4 3 53 0 true 1 true 2 true 3 true 57
+driver 5 3 53 0 false 1 true 2 true 3 true 57
+driver 6 3 53 4 true 5 true 57
+driver 7 3 53 4 true 5 true 6 true 7 true 8 true 57
+driver 8 3 53 4 true 5 true 32 true 33 true 34 true 57
+driver 9 3 53 4 true 5 true 0 true 34 true 57
+driver 10 3 53 4 true 5 true 0 false 34 true 57
+driver 11 3 53 4 true 5 true 35 true 36 true 57
+driver 12 3 53 6 true 7 true 8 true 57
+driver 13 3 53 6 true 7 true 8 true 35 true 36 true 57
+driver 14 0 50 9 true 10 true 11 true 12 true 54
+driver 15 2 52 13 true 14 true 15 true 16 true 17 true 56
+driver 16 2 52 23 true 24 true 25 true 26 true 56
+driver 17 1 51 24 true 39 true 55
+driver 18 1 51 24 true 25 true 31 true 55
+driver 19 1 51 24 true 25 true 41 true 55
+driver 20 1 51 24 true 39 true 40 true 41 true 55
+driver 21 1 51 24 true 25 true 31 true 40 true 41 true 55
+driver 22 1 51 27 true 39 true 55
+driver 23 1 51 27 true 25 true 31 true 55
+driver 24 1 51 27 true 28 true 29 true 30 true 31 true 55
+driver 25 1 51 27 true 25 true 41 true 55
+driver 26 1 51 27 true 28 true 29 true 30 true 41 true 55
+driver 27 1 51 27 true 39 true 40 true 41 true 55
+driver 28 1 51 27 true 25 true 31 true 40 true 41 true 55
+driver 29 3 53 32 true 33 true 34 true 57
+driver 30 3 53 32 true 33 true 34 true 35 true 36 true 57
+driver 31 3 53 32 true 3 true 57
+driver 32 3 53 35 true 36 true 57
+driver 33 1 51 37 true 38 true 39 true 55
+driver 34 1 51 37 true 38 true 39 true 40 true 41 true 55
+driver 35 1 51 40 true 41 true 55
+driver 36 0 50 42 true 43 true 44 true 45 true 46 true 54
+driver 37 0 50 42 true 43 true 21 true 48 true 49 true 54
+driver 38 0 50 47 true 48 true 49 true 54

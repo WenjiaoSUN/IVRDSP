@@ -1,0 +1,58 @@
+//Schedules: driver idDriver idDepot indexStarting tripWithWorkingStatus indexEnding 
+driver 0 1 51 0 true 1 true 39 true 54
+driver 1 1 51 0 true 38 true 39 true 54
+driver 2 1 51 0 true 1 true 4 true 54
+driver 3 1 51 0 true 38 true 4 true 54
+driver 4 1 51 0 true 3 true 4 true 54
+driver 5 1 51 0 true 1 true 2 true 3 true 4 true 54
+driver 6 1 51 0 true 1 true 39 true 40 true 4 true 54
+driver 7 1 51 0 true 38 true 39 true 40 true 4 true 54
+driver 8 1 51 0 true 1 true 18 true 54
+driver 9 1 51 0 true 38 true 18 true 54
+driver 10 2 52 1 true 2 true 55
+driver 11 2 52 1 true 41 true 42 true 43 true 55
+driver 12 2 52 1 true 41 true 42 true 45 true 55
+driver 13 2 52 1 true 2 true 44 true 45 true 55
+driver 14 2 52 5 true 28 true 9 true 55
+driver 15 2 52 5 true 6 true 7 true 8 true 9 true 55
+driver 16 2 52 10 true 11 true 12 true 55
+driver 17 2 52 10 true 11 true 9 true 55
+driver 18 1 51 13 true 14 true 54
+driver 19 1 51 13 true 14 true 40 true 4 true 54
+driver 20 1 51 13 true 14 true 40 true 18 true 54
+driver 21 1 51 15 true 16 true 17 true 18 true 54
+driver 22 1 51 19 true 20 true 21 true 22 true 54
+driver 23 1 51 23 true 24 true 54
+driver 24 1 51 23 true 24 true 13 true 14 true 54
+driver 25 1 51 23 true 31 true 54
+driver 26 1 51 23 true 24 true 40 true 4 true 54
+driver 27 1 51 23 true 31 true 40 true 4 true 54
+driver 28 1 51 23 true 24 true 40 true 18 true 54
+driver 29 1 51 23 true 31 true 40 true 18 true 54
+driver 30 1 51 23 true 16 true 17 true 18 true 54
+driver 31 0 50 25 true 28 true 53
+driver 32 0 50 25 true 26 true 27 true 28 true 53
+driver 33 0 50 25 true 26 true 7 true 8 true 53
+driver 34 0 50 25 true 6 true 7 true 8 true 53
+driver 35 0 50 25 true 37 true 53
+driver 36 0 50 25 true 26 true 27 true 37 true 53
+driver 37 0 50 29 true 30 true 31 true 32 true 53
+driver 38 0 50 33 true 8 true 53
+driver 39 0 50 33 true 34 true 35 true 36 true 37 true 53
+driver 40 2 52 38 true 41 true 42 true 43 true 55
+driver 41 2 52 38 true 41 true 42 true 45 true 55
+driver 42 1 51 40 true 4 true 54
+driver 43 1 51 40 true 18 true 54
+driver 44 2 52 44 true 45 true 55
+driver 45 0 50 46 true 47 true 53
+driver 46 0 50 46 true 5 true 28 true 53
+driver 47 0 50 46 true 5 true 6 true 7 true 8 true 53
+driver 48 0 50 46 true 5 true 37 true 53
+driver 49 0 50 46 true 21 true 37 true 53
+driver 50 0 50 46 true 35 true 36 true 37 true 53
+driver 51 2 52 47 true 12 true 55
+driver 52 2 52 47 true 9 true 55
+driver 53 2 52 47 true 12 true 1 true 2 true 55
+driver 54 2 52 48 true 49 true 55
+
+

@@ -1,0 +1,93 @@
+//instance
+//nbCities:5; nbDepots:2; size:180 180;nbTrips:450;nbCombinedTrips0;planningHorizon:0-4320;maxDriving:540;maxWorking:720
+//instance
+nbCities:5; nbDepots:2; size:180 180;nbTrips:450;nbCombinedTrips0;planningHorizon:0-4320;maxDriving:540;maxWorking:720
+//nbVehicles in the solution 
+21
+//nbDrivers in the solution 
+59
+//total cost of the solution (not true and we don't care here which will re-decide by three index model)
+2743074.0
+//vehicle routes in the solution: idVehicle, nbTrips, idStDepot, [idTrips], idEnDepot
+vehicle 0 0 16 0 91 92 93 94 95 96 389 390 97 274 50 51 250 251 252 253 0
+vehicle 1 1 25 0 159 146 147 148 285 286 287 244 320 68 69 70 71 72 73 74 75 61 62 63 64 138 384 199 200 0
+vehicle 2 2 2 0 205 330 1
+vehicle 3 3 36 0 261 262 263 264 242 243 410 411 179 208 211 212 213 415 187 130 131 132 133 134 135 136 218 219 220 221 222 223 8 9 428 429 430 431 432 433 1
+vehicle 4 4 2 0 329 206 1
+vehicle 5 5 7 0 368 369 370 371 372 373 374 0
+vehicle 6 6 13 0 381 0 338 349 350 141 142 18 19 165 249 119 36 0
+vehicle 7 7 9 0 396 397 398 399 400 401 402 20 90 0
+vehicle 8 8 10 0 435 436 437 348 339 340 341 201 202 354 0
+vehicle 9 9 31 0 442 151 444 445 312 313 314 37 183 109 41 111 112 113 114 115 116 103 104 105 106 107 386 387 388 30 31 117 118 394 395 0
+vehicle 10 10 9 1 54 55 56 427 10 301 293 294 295 1
+vehicle 11 11 33 1 145 160 240 423 424 425 426 412 413 414 334 335 375 376 377 378 379 380 126 127 79 80 81 82 83 84 108 171 172 173 174 175 176 0
+vehicle 12 12 9 1 152 153 154 298 299 300 11 28 29 1
+vehicle 13 13 31 1 161 162 163 318 319 245 246 192 193 194 365 366 367 355 356 357 358 359 15 16 46 7 34 35 120 121 122 57 58 59 60 1
+vehicle 14 14 38 1 283 284 149 150 164 288 331 332 321 42 43 44 45 434 336 337 1 383 139 385 361 17 143 89 21 22 236 237 238 239 224 225 226 227 228 229 230 231 1
+vehicle 15 15 29 1 308 409 302 303 38 39 40 110 362 363 364 195 137 438 439 440 268 269 270 271 272 273 98 323 324 325 168 169 170 0
+vehicle 16 16 25 1 315 316 265 344 345 448 449 305 306 217 196 197 382 2 267 441 322 99 100 101 102 289 290 291 292 0
+vehicle 17 17 36 1 342 343 266 177 178 207 180 280 281 123 124 125 76 77 78 128 198 3 4 86 87 88 144 391 392 393 52 53 23 24 25 26 27 12 13 14 1
+vehicle 18 18 30 1 408 309 310 311 446 333 181 182 304 184 185 186 416 417 418 259 260 65 66 67 360 85 232 49 248 166 167 326 327 328 1
+vehicle 19 19 34 1 420 421 422 241 317 443 275 276 277 278 279 209 210 282 254 255 256 257 140 351 352 353 203 204 247 32 33 235 296 297 155 156 157 158 1
+vehicle 20 20 25 1 447 346 347 214 215 216 307 129 188 189 190 191 258 419 5 6 47 48 233 234 403 404 405 406 407 1
+//driver schedule in the solution: idDriver, nbTrips, idStDepot, [idTrips]
+driver 0 0 8 0 68 true 69 true 70 true 71 true 72 true 73 true 74 true 75 true
+driver 1 1 6 0 91 true 92 true 93 true 94 true 95 true 96 true
+driver 2 2 6 0 171 true 172 true 173 true 174 true 175 true 176 true
+driver 3 3 6 1 218 true 219 true 220 true 221 true 222 true 223 true
+driver 4 4 8 1 224 true 225 true 226 true 227 true 228 true 229 true 230 true 231 true
+driver 5 5 7 0 368 true 369 true 370 true 371 true 372 true 373 true 374 true
+driver 6 6 6 0 375 true 376 true 377 true 378 true 379 true 380 true
+driver 7 7 5 1 403 true 404 true 405 true 406 true 407 true
+driver 8 8 4 0 165 true 249 true 119 true 36 true
+driver 9 9 4 1 382 true 2 true 267 true 441 true
+driver 10 10 5 1 391 true 392 true 393 true 52 true 53 true
+driver 11 11 9 1 283 true 284 true 149 true 150 true 164 true 288 true 331 true 332 true 321 true
+driver 12 12 6 0 261 true 262 true 263 true 264 true 242 true 243 true
+driver 13 13 9 0 381 true 0 true 338 true 349 true 350 true 141 true 142 true 18 true 19 true
+driver 14 14 8 0 99 true 100 true 101 true 102 true 289 true 290 true 291 true 292 true
+driver 15 15 8 0 103 true 104 true 105 true 106 true 107 true 386 true 387 true 388 true
+driver 16 16 7 0 329 true 206 true 412 true 413 true 414 true 334 true 335 true
+driver 17 17 6 0 205 true 330 true 207 true 180 true 280 true 281 true
+driver 18 18 8 1 184 true 185 true 186 true 416 true 417 true 418 true 259 true 260 true
+driver 19 19 9 1 152 true 153 true 154 true 298 true 299 true 300 true 11 true 28 true 29 true
+driver 20 20 8 0 129 true 188 true 189 true 190 true 191 true 258 true 419 true 137 true
+driver 21 21 8 0 109 true 41 true 111 true 112 true 113 true 114 true 115 true 116 true
+driver 22 22 9 1 355 true 356 true 357 true 358 true 359 true 15 true 16 true 46 true 7 true
+driver 23 23 6 0 30 true 31 true 117 true 118 true 394 true 395 true
+driver 24 24 8 0 302 true 303 true 38 true 39 true 40 true 110 true 362 true 363 true
+driver 25 25 8 1 42 true 43 true 44 true 45 true 254 true 255 true 256 true 257 true
+driver 26 26 9 0 126 true 127 true 79 true 80 true 81 true 82 true 83 true 84 true 108 true
+driver 27 27 5 1 342 true 343 true 266 true 177 true 178 true
+driver 28 28 9 1 17 true 143 true 89 true 21 true 22 true 236 true 237 true 238 true 239 true
+driver 29 29 9 1 140 true 351 true 352 true 353 true 203 true 204 true 247 true 32 true 33 true
+driver 30 30 8 1 232 true 49 true 248 true 166 true 167 true 326 true 327 true 328 true
+driver 31 31 8 1 214 true 215 true 216 true 307 true 364 true 195 true 196 true 197 true
+driver 32 32 7 1 145 true 160 true 240 true 423 true 424 true 425 true 426 true
+driver 33 33 7 1 315 true 316 true 265 true 344 true 345 true 448 true 449 true
+driver 34 34 10 0 389 true 390 true 97 true 274 true 50 true 51 true 250 true 251 true 252 true 253 true
+driver 35 35 9 0 396 true 397 true 398 true 399 true 400 true 401 true 402 true 20 true 90 true
+driver 36 36 8 1 8 true 9 true 428 true 429 true 430 true 431 true 432 true 433 true
+driver 37 37 8 1 23 true 24 true 25 true 26 true 27 true 12 true 13 true 14 true
+driver 38 38 11 1 65 true 66 true 67 true 360 true 85 true 5 true 6 true 47 true 48 true 233 true 234 true
+driver 39 39 8 0 273 true 98 true 323 true 324 true 325 true 168 true 169 true 170 true
+driver 40 40 7 1 235 true 296 true 297 true 155 true 156 true 157 true 158 true
+driver 41 41 9 1 420 true 421 true 422 true 241 true 317 true 443 true 447 true 346 true 347 true
+driver 42 42 8 0 61 true 62 true 63 true 64 true 138 true 384 true 199 true 200 true
+driver 43 43 9 0 442 true 151 true 444 true 445 true 312 true 313 true 314 true 37 true 183 true
+driver 44 44 9 0 159 true 146 true 147 true 148 true 285 true 286 true 287 true 244 true 320 true
+driver 45 45 10 0 435 true 436 true 437 true 348 true 339 true 340 true 341 true 201 true 202 true 354 true
+driver 46 46 8 1 434 true 336 true 337 true 1 true 383 true 139 true 385 true 361 true
+driver 47 47 6 1 181 true 182 true 304 true 305 true 306 true 217 true
+driver 48 48 8 0 198 true 3 true 4 true 86 true 87 true 88 true 144 true 322 true
+driver 49 49 6 1 192 true 193 true 194 true 365 true 366 true 367 true
+driver 50 50 7 0 123 true 124 true 125 true 76 true 77 true 78 true 128 true
+driver 51 51 6 1 408 true 309 true 310 true 311 true 446 true 333 true
+driver 52 52 9 1 54 true 55 true 56 true 427 true 10 true 301 true 293 true 294 true 295 true
+driver 53 53 8 1 275 true 276 true 277 true 278 true 279 true 209 true 210 true 282 true
+driver 54 54 9 1 308 true 409 true 410 true 411 true 179 true 208 true 211 true 212 true 213 true
+driver 55 55 9 1 415 true 187 true 130 true 131 true 132 true 133 true 134 true 135 true 136 true
+driver 56 56 7 1 161 true 162 true 163 true 318 true 319 true 245 true 246 true
+driver 57 57 8 0 438 true 439 true 440 true 268 true 269 true 270 true 271 true 272 true
+driver 58 58 9 1 34 true 35 true 120 true 121 true 122 true 57 true 58 true 59 true 60 true
+

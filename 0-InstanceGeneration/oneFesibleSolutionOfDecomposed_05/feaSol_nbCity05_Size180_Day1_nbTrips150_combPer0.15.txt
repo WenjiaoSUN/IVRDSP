@@ -1,0 +1,29 @@
+//Here for varDriving  idOfDriver idOfDepot indexDepotAsStartPoint idOfTrip whetherDrive    indexDepotAsEndPoint
+driver 0 1 151 0 true 1 true 2 true 3 true 4 true 5 true 6 true 7 true 153
+driver 1 1 151 8 true 9 true 10 true 7 false 11 true 12 true 153
+driver 2 1 151 13 true 4 false 14 true 15 true 153
+driver 3 0 150 16 true 17 true 18 true 19 true 20 true 21 true 22 true 152
+driver 4 1 151 23 true 24 true 25 true 26 true 27 true 28 true 29 true 153
+driver 5 1 151 30 true 31 true 32 true 33 true 23 false 34 true 35 true 153
+driver 6 0 150 36 true 3 false 37 true 38 true 39 true 152
+driver 7 0 150 40 true 32 false 41 true 42 true 43 true 152
+driver 8 1 151 44 true 45 true 46 true 47 true 10 false 48 true 153
+driver 9 1 151 49 true 50 true 16 false 51 true 39 false 52 true 153
+driver 10 0 150 53 true 51 false 54 true 55 true 56 true 57 true 58 true 152
+driver 11 1 151 59 true 50 false 60 true 61 true 62 true 63 true 153
+driver 12 1 151 64 true 33 false 65 true 66 true 2 false 67 true 68 true 153
+driver 13 1 151 69 true 70 true 36 false 71 true 72 true 73 true 74 true 153
+driver 14 0 150 75 true 27 false 76 true 77 true 78 true 152
+driver 15 1 151 79 true 80 true 70 false 81 true 45 false 82 true 153
+driver 16 0 150 83 true 24 false 84 true 85 true 86 true 152
+driver 17 0 150 87 true 69 false 88 true 89 true 90 true 91 true 152
+driver 18 1 151 92 true 53 false 93 true 14 false 94 true 95 true 96 true 153
+driver 19 1 151 97 true 31 false 98 true 83 false 99 true 100 true 101 true 153
+driver 20 1 151 102 true 103 true 104 true 105 true 106 true 107 true 108 true 109 true 153
+driver 21 1 151 110 true 111 true 112 true 113 true 114 true 115 true 153
+driver 22 0 150 116 true 117 true 118 true 119 true 120 true 121 true 122 true 152
+driver 23 0 150 123 true 124 true 125 true 126 true 127 true 128 true 129 true 152
+driver 24 0 150 130 true 131 true 132 true 133 true 134 true 152
+driver 25 1 151 135 true 136 true 137 true 138 true 139 true 140 true 141 true 153
+driver 26 1 151 142 true 143 true 144 true 145 true 146 true 153
+driver 27 0 150 147 true 148 true 149 true 152

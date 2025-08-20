@@ -1,0 +1,10 @@
+//instance 1 nbCities:5; nbDepots:2; size:180 180;nbTrips:20;nbCombinedTrips1;planningHorizon:0-1440;maxDriving:540;maxWorking:720;
+//nbNodes 26, nbArcs: 76, maxPerCombined: 0.1, nbDriverAvailable: 6; 
+//The minimum cost is: 16586.0// The elapsed time is: 1.295 sec
+//Schedules: driver idDriver idDepot indexStarting tripWithWorkingStatus indexEnding 
+Driver 0 0 20 4 true 5 true 6 true 7 true 22
+Driver 1 0 20 8 true 9 true 10 true 11 true 12 true 16 true 17 true 22
+Driver 2 1 21 13 true 5 false 23
+Driver 3 1 21 0 true 1 true 2 true 3 true 14 true 15 true 18 true 19 true 23
+
+

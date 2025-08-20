@@ -1,0 +1,307 @@
+//DriverScheduling solution from column generation: idOfDriver idOfDepot indexStartingDepot List<TripWithWorkingStatus> indexEndingDepot
+driver 0 3 203 0 true 1 true 2 true 3 true 207
+driver 1 3 203 0 false 1 true 2 true 3 true 207
+driver 2 3 203 4 true 5 true 207
+driver 3 3 203 4 true 5 true 6 true 7 true 8 true 207
+driver 4 3 203 4 true 163 true 96 true 207
+driver 5 3 203 4 true 5 true 138 true 176 true 96 true 207
+driver 6 3 203 4 true 5 true 138 true 50 true 207
+driver 7 3 203 6 true 7 true 8 true 207
+driver 8 3 203 6 true 7 true 172 true 141 true 207
+driver 9 3 203 6 true 7 true 140 true 141 true 207
+driver 10 3 203 6 true 7 true 69 true 141 true 207
+driver 11 3 203 6 true 7 true 172 true 70 true 207
+driver 12 3 203 6 true 7 true 140 true 70 true 207
+driver 13 3 203 6 true 7 true 69 true 70 true 207
+driver 14 0 200 9 true 10 true 11 true 12 true 204
+driver 15 0 200 9 true 10 true 11 true 76 true 204
+driver 16 1 201 12 true 77 true 33 true 205
+driver 17 1 201 12 true 14 true 15 true 107 true 205
+driver 18 1 201 12 true 77 true 107 true 205
+driver 19 1 201 12 true 14 true 15 true 16 true 80 true 205
+driver 20 1 201 12 true 14 true 15 true 16 false 80 true 205
+driver 21 1 201 12 true 77 true 16 true 80 true 205
+driver 22 1 201 12 true 77 true 16 false 80 true 205
+driver 23 2 202 13 true 14 true 74 true 75 true 206
+driver 24 2 202 13 true 14 true 15 true 16 true 17 true 206
+driver 25 2 202 13 true 14 true 15 true 16 false 17 false 206
+driver 26 2 202 13 true 14 true 15 true 16 false 17 false 206
+driver 27 2 202 13 true 77 true 16 true 17 true 206
+driver 28 2 202 13 true 77 true 16 false 17 false 206
+driver 29 2 202 13 true 77 true 16 false 17 false 206
+driver 30 0 200 14 true 132 true 204
+driver 31 2 202 18 true 43 true 120 true 28 true 206
+driver 32 2 202 18 true 43 true 120 true 28 false 206
+driver 33 2 202 18 true 19 true 20 true 21 true 28 true 206
+driver 34 2 202 18 true 19 true 20 false 21 true 28 false 206
+driver 35 2 202 18 true 19 true 20 false 21 true 28 false 206
+driver 36 2 202 18 true 19 true 27 true 28 true 206
+driver 37 2 202 18 true 19 true 27 true 28 false 206
+driver 38 2 202 18 true 19 true 164 true 165 true 206
+driver 39 2 202 18 true 19 true 164 false 165 true 206
+driver 40 3 203 22 true 23 true 166 true 167 true 197 true 207
+driver 41 2 202 24 true 20 true 21 true 28 true 206
+driver 42 2 202 24 true 20 false 21 true 28 false 206
+driver 43 2 202 24 true 20 false 21 true 28 false 206
+driver 44 2 202 24 true 27 true 28 true 206
+driver 45 2 202 24 true 27 true 28 false 206
+driver 46 2 202 24 true 25 true 26 true 27 true 28 true 206
+driver 47 2 202 24 true 25 true 26 true 27 true 28 false 206
+driver 48 2 202 24 true 20 true 21 true 22 true 23 true 206
+driver 49 2 202 24 true 20 false 21 true 22 true 23 true 206
+driver 50 2 202 24 true 164 true 165 true 206
+driver 51 2 202 24 true 164 false 165 true 206
+driver 52 2 202 24 true 25 true 26 true 164 true 165 true 206
+driver 53 2 202 24 true 25 true 26 true 164 false 165 true 206
+driver 54 2 202 24 true 20 true 194 true 164 true 165 true 206
+driver 55 2 202 24 true 20 false 194 true 164 false 165 true 206
+driver 56 2 202 24 true 20 false 194 true 164 false 165 true 206
+driver 57 3 203 28 true 121 true 157 true 207
+driver 58 3 203 28 false 121 true 157 true 207
+driver 59 3 203 28 true 108 true 197 true 207
+driver 60 3 203 28 false 108 true 197 true 207
+driver 61 3 203 28 true 166 true 167 true 197 true 207
+driver 62 3 203 28 false 166 true 167 true 197 true 207
+driver 63 3 203 28 true 121 true 122 true 197 true 207
+driver 64 3 203 28 false 121 true 122 true 197 true 207
+driver 65 3 203 28 true 188 true 189 true 207
+driver 66 3 203 28 false 188 true 189 true 207
+driver 67 3 203 28 true 166 true 53 true 188 true 189 true 207
+driver 68 3 203 28 false 166 true 53 true 188 true 189 true 207
+driver 69 0 200 29 true 30 true 31 true 34 true 204
+driver 70 1 201 32 true 33 true 205
+driver 71 1 201 32 true 107 true 205
+driver 72 1 201 32 true 16 true 80 true 205
+driver 73 1 201 32 true 16 false 80 true 205
+driver 74 1 201 32 true 16 true 78 true 79 true 80 true 205
+driver 75 1 201 32 true 16 false 78 true 79 true 80 true 205
+driver 76 1 201 32 true 16 true 17 true 83 true 84 true 205
+driver 77 1 201 32 true 16 false 17 false 83 true 84 true 205
+driver 78 1 201 32 true 16 false 17 false 83 true 84 true 205
+driver 79 3 203 35 true 36 true 150 true 151 true 207
+driver 80 3 203 35 true 36 true 150 true 39 true 40 true 207
+driver 81 3 203 35 true 58 true 207
+driver 82 3 203 35 true 137 true 57 true 58 true 207
+driver 83 1 201 41 true 45 true 205
+driver 84 1 201 41 true 42 true 43 true 44 true 45 true 205
+driver 85 1 201 41 true 45 true 46 true 47 true 205
+driver 86 0 200 44 true 45 true 123 true 204
+driver 87 0 200 44 true 45 true 46 true 47 true 123 true 204
+driver 88 1 201 46 true 47 true 205
+driver 89 1 201 46 true 199 true 205
+driver 90 1 201 46 true 47 true 109 true 199 true 205
+driver 91 1 201 46 true 47 true 197 true 198 true 199 true 205
+driver 92 2 202 48 true 8 true 28 true 206
+driver 93 2 202 48 true 8 true 28 false 206
+driver 94 2 202 48 true 49 true 178 true 179 true 206
+driver 95 2 202 48 true 8 true 51 true 178 true 179 true 206
+driver 96 2 202 48 true 172 true 179 true 206
+driver 97 2 202 48 true 8 true 28 true 166 true 53 true 206
+driver 98 2 202 48 true 8 true 28 false 166 true 53 true 206
+driver 99 2 202 48 true 49 true 52 true 53 true 206
+driver 100 2 202 48 true 49 true 52 false 53 true 206
+driver 101 2 202 48 true 8 true 51 true 52 true 53 true 206
+driver 102 2 202 48 true 8 true 51 true 52 false 53 true 206
+driver 103 2 202 48 true 49 true 178 true 112 true 206
+driver 104 2 202 48 true 8 true 51 true 178 true 112 true 206
+driver 105 3 203 51 true 178 true 141 true 207
+driver 106 3 203 51 true 178 true 70 true 207
+driver 107 3 203 51 true 178 true 179 true 188 true 189 true 207
+driver 108 3 203 51 true 52 true 53 true 188 true 189 true 207
+driver 109 3 203 51 true 52 false 53 true 188 true 189 true 207
+driver 110 3 203 54 true 55 true 56 true 57 true 58 true 207
+driver 111 1 201 59 true 60 true 63 true 64 true 205
+driver 112 3 203 65 true 66 true 157 true 207
+driver 113 3 203 65 true 66 true 67 true 156 true 157 true 207
+driver 114 2 202 71 true 72 true 73 true 74 true 75 true 206
+driver 115 2 202 71 true 72 true 73 false 74 true 75 true 206
+driver 116 2 202 71 true 72 true 17 true 206
+driver 117 2 202 71 true 72 true 17 false 206
+driver 118 2 202 71 true 72 true 106 true 16 true 17 true 206
+driver 119 2 202 71 true 72 true 106 true 16 false 17 false 206
+driver 120 2 202 71 true 72 true 106 true 16 false 17 false 206
+driver 121 1 201 76 true 77 true 33 true 205
+driver 122 1 201 76 true 77 true 107 true 205
+driver 123 1 201 76 true 77 true 16 true 80 true 205
+driver 124 1 201 76 true 77 true 16 false 80 true 205
+driver 125 0 200 77 true 33 true 34 true 204
+driver 126 1 201 81 true 82 true 80 true 205
+driver 127 1 201 81 true 82 true 78 true 79 true 80 true 205
+driver 128 1 201 81 true 82 true 17 true 83 true 84 true 205
+driver 129 1 201 81 true 82 true 17 false 83 true 84 true 205
+driver 130 2 202 85 true 86 true 87 true 206
+driver 131 2 202 85 true 86 true 87 true 88 true 89 true 206
+driver 132 2 202 88 true 89 true 206
+driver 133 1 201 90 true 52 true 91 true 205
+driver 134 1 201 90 true 52 false 91 true 205
+driver 135 1 201 90 true 178 true 141 true 158 true 205
+driver 136 1 201 90 true 178 true 70 true 158 true 205
+driver 137 1 201 90 true 178 true 173 true 174 true 205
+driver 138 3 203 92 true 153 true 21 true 207
+driver 139 3 203 92 false 153 true 21 true 207
+driver 140 3 203 92 true 162 true 163 true 96 true 207
+driver 141 3 203 92 false 162 true 163 true 96 true 207
+driver 142 3 203 92 true 153 true 194 true 96 true 207
+driver 143 3 203 92 false 153 true 194 true 96 true 207
+driver 144 3 203 92 true 184 true 185 true 96 true 207
+driver 145 3 203 92 false 184 true 185 true 96 true 207
+driver 146 3 203 92 true 153 true 154 true 185 true 96 true 207
+driver 147 3 203 92 false 153 true 154 true 185 true 96 true 207
+driver 148 3 203 92 true 93 true 94 true 95 true 96 true 207
+driver 149 3 203 92 false 93 true 94 true 95 true 96 true 207
+driver 150 1 201 93 true 94 true 95 true 186 true 187 true 205
+driver 151 1 201 103 true 31 true 205
+driver 152 1 201 103 true 117 true 118 true 119 true 205
+driver 153 1 201 103 true 31 true 32 true 33 true 205
+driver 154 1 201 103 true 117 true 106 true 107 true 205
+driver 155 1 201 103 true 104 true 105 true 106 true 107 true 205
+driver 156 1 201 103 true 104 false 105 true 106 true 107 true 205
+driver 157 1 201 103 true 31 true 32 true 107 true 205
+driver 158 2 202 108 true 109 true 110 true 111 true 112 true 206
+driver 159 2 202 108 true 109 true 110 true 111 true 114 true 206
+driver 160 1 201 109 true 199 true 205
+driver 161 2 202 113 true 114 true 206
+driver 162 1 201 115 true 116 true 31 true 205
+driver 163 1 201 115 true 116 true 117 true 118 true 119 true 205
+driver 164 1 201 115 true 116 true 31 true 32 true 33 true 205
+driver 165 1 201 115 true 116 true 117 true 106 true 107 true 205
+driver 166 1 201 115 true 116 true 31 true 32 true 107 true 205
+driver 167 0 200 120 true 28 true 108 true 123 true 204
+driver 168 0 200 120 true 28 false 108 true 123 true 204
+driver 169 0 200 120 true 28 true 121 true 122 true 123 true 204
+driver 170 0 200 120 true 28 false 121 true 122 true 123 true 204
+driver 171 2 202 121 true 87 true 206
+driver 172 2 202 121 true 87 true 88 true 89 true 206
+driver 173 2 202 124 true 125 true 126 true 206
+driver 174 2 202 124 true 125 true 126 true 127 true 128 true 206
+driver 175 2 202 124 true 125 true 126 true 113 true 114 true 206
+driver 176 2 202 124 true 125 true 89 true 206
+driver 177 2 202 124 true 125 true 126 true 88 true 89 true 206
+driver 178 2 202 127 true 128 true 206
+driver 179 2 202 127 true 128 true 88 true 89 true 206
+driver 180 2 202 127 true 190 true 191 true 192 true 206
+driver 181 0 200 129 true 130 true 131 true 73 true 132 true 204
+driver 182 0 200 129 true 130 true 131 true 73 false 132 true 204
+driver 183 2 202 133 true 134 true 135 true 136 true 137 true 206
+driver 184 2 202 133 true 56 true 206
+driver 185 1 201 135 true 33 true 205
+driver 186 1 201 135 true 107 true 205
+driver 187 1 201 135 true 16 true 80 true 205
+driver 188 1 201 135 true 16 false 80 true 205
+driver 189 1 201 135 true 16 true 78 true 79 true 80 true 205
+driver 190 1 201 135 true 16 false 78 true 79 true 80 true 205
+driver 191 3 203 138 true 176 true 96 true 207
+driver 192 3 203 138 true 50 true 207
+driver 193 3 203 138 true 139 true 156 true 157 true 207
+driver 194 3 203 138 true 176 true 141 true 207
+driver 195 3 203 138 true 178 true 141 true 207
+driver 196 3 203 138 true 50 true 51 true 178 true 141 true 207
+driver 197 3 203 138 true 139 true 171 true 172 true 141 true 207
+driver 198 3 203 138 true 139 true 171 true 140 true 141 true 207
+driver 199 3 203 138 true 139 true 68 true 140 true 141 true 207
+driver 200 3 203 138 true 139 true 68 false 140 true 141 true 207
+driver 201 3 203 138 true 139 true 171 true 69 true 141 true 207
+driver 202 0 200 142 true 104 true 143 true 144 true 204
+driver 203 0 200 142 true 104 false 143 false 144 true 204
+driver 204 0 200 142 true 104 false 143 false 144 true 204
+driver 205 0 200 142 true 104 true 143 true 169 true 204
+driver 206 0 200 142 true 104 false 143 false 169 true 204
+driver 207 0 200 142 true 104 false 143 false 169 true 204
+driver 208 0 200 142 true 31 true 34 true 204
+driver 209 0 200 142 true 117 true 118 true 119 true 34 true 204
+driver 210 0 200 142 true 31 true 32 true 33 true 34 true 204
+driver 211 3 203 145 true 2 true 3 true 207
+driver 212 0 200 149 true 73 true 132 true 204
+driver 213 0 200 149 true 73 false 132 true 204
+driver 214 0 200 149 true 150 true 39 true 31 true 34 true 204
+driver 215 0 200 149 true 118 true 119 true 34 true 204
+driver 216 2 202 152 true 92 true 153 true 154 true 155 true 206
+driver 217 2 202 152 true 92 false 153 true 154 true 155 true 206
+driver 218 2 202 152 true 28 true 206
+driver 219 2 202 152 true 28 false 206
+driver 220 2 202 152 true 92 true 153 true 21 true 28 true 206
+driver 221 2 202 152 true 92 false 153 true 21 true 28 false 206
+driver 222 2 202 152 true 92 false 153 true 21 true 28 false 206
+driver 223 2 202 152 true 6 true 7 true 8 true 28 true 206
+driver 224 2 202 152 true 6 true 7 true 8 true 28 false 206
+driver 225 2 202 152 true 22 true 23 true 206
+driver 226 2 202 152 true 92 true 184 true 165 true 206
+driver 227 2 202 152 true 92 false 184 true 165 true 206
+driver 228 2 202 152 true 92 true 153 true 154 true 165 true 206
+driver 229 2 202 152 true 92 false 153 true 154 true 165 true 206
+driver 230 2 202 152 true 138 true 176 true 164 true 165 true 206
+driver 231 2 202 152 true 138 true 176 true 164 false 165 true 206
+driver 232 1 201 153 true 194 true 195 true 196 true 205
+driver 233 1 201 153 true 154 true 155 true 108 true 205
+driver 234 1 201 153 true 21 true 28 true 108 true 205
+driver 235 1 201 153 true 21 true 28 false 108 true 205
+driver 236 1 201 153 true 194 true 186 true 187 true 205
+driver 237 1 201 153 true 154 true 185 true 186 true 187 true 205
+driver 238 1 201 153 true 154 true 155 true 166 true 167 true 205
+driver 239 1 201 153 true 21 true 28 true 166 true 167 true 205
+driver 240 1 201 153 true 21 true 28 false 166 true 167 true 205
+driver 241 1 201 153 true 154 true 165 true 166 true 167 true 205
+driver 242 1 201 153 true 154 true 155 true 121 true 122 true 205
+driver 243 1 201 153 true 21 true 28 true 121 true 122 true 205
+driver 244 1 201 153 true 21 true 28 false 121 true 122 true 205
+driver 245 1 201 162 true 163 true 186 true 187 true 205
+driver 246 1 201 162 true 174 true 205
+driver 247 1 201 162 true 163 true 173 true 174 true 205
+driver 248 2 202 166 true 53 true 206
+driver 249 2 202 166 true 53 true 127 true 128 true 206
+driver 250 2 202 166 true 53 true 113 true 114 true 206
+driver 251 2 202 166 true 53 true 88 true 89 true 206
+driver 252 0 200 168 true 143 true 144 true 204
+driver 253 0 200 168 true 143 false 144 true 204
+driver 254 0 200 168 true 143 true 169 true 204
+driver 255 0 200 168 true 143 false 169 true 204
+driver 256 1 201 170 true 156 true 157 true 158 true 205
+driver 257 1 201 170 true 171 true 172 true 141 true 158 true 205
+driver 258 1 201 170 true 171 true 140 true 141 true 158 true 205
+driver 259 1 201 170 true 68 true 140 true 141 true 158 true 205
+driver 260 1 201 170 true 68 false 140 true 141 true 158 true 205
+driver 261 1 201 170 true 171 true 69 true 141 true 158 true 205
+driver 262 1 201 170 true 68 true 69 true 141 true 158 true 205
+driver 263 1 201 170 true 68 false 69 true 141 true 158 true 205
+driver 264 1 201 170 true 171 true 172 true 70 true 158 true 205
+driver 265 1 201 170 true 171 true 140 true 70 true 158 true 205
+driver 266 1 201 170 true 68 true 140 true 70 true 158 true 205
+driver 267 1 201 170 true 68 false 140 true 70 true 158 true 205
+driver 268 1 201 170 true 171 true 69 true 70 true 158 true 205
+driver 269 2 202 175 true 176 true 164 true 165 true 206
+driver 270 2 202 175 true 176 true 164 false 165 true 206
+driver 271 2 202 175 true 176 true 179 true 206
+driver 272 2 202 175 true 178 true 179 true 206
+driver 273 2 202 175 true 50 true 51 true 178 true 179 true 206
+driver 274 2 202 175 true 52 true 53 true 206
+driver 275 2 202 175 true 52 false 53 true 206
+driver 276 2 202 175 true 50 true 51 true 52 true 53 true 206
+driver 277 2 202 175 true 50 true 51 true 52 false 53 true 206
+driver 278 0 200 180 true 181 true 182 true 183 true 204
+driver 279 1 201 184 true 185 true 186 true 187 true 205
+driver 280 1 201 184 true 165 true 166 true 167 true 205
+driver 281 1 201 184 true 165 true 166 true 91 true 205
+driver 282 1 201 184 true 177 true 52 true 91 true 205
+driver 283 1 201 184 true 177 true 52 false 91 true 205
+driver 284 1 201 193 true 195 true 196 true 205
+driver 285 1 201 193 true 20 true 194 true 195 true 196 true 205
+driver 286 1 201 193 true 20 false 194 true 195 true 196 true 205
+driver 287 1 201 193 true 20 true 21 true 28 true 108 true 205
+driver 288 1 201 193 true 20 false 21 true 28 false 108 true 205
+driver 289 1 201 193 true 20 false 21 true 28 false 108 true 205
+driver 290 1 201 193 true 27 true 28 true 108 true 205
+driver 291 1 201 193 true 27 true 28 false 108 true 205
+driver 292 1 201 193 true 186 true 187 true 205
+driver 293 1 201 193 true 20 true 194 true 186 true 187 true 205
+driver 294 1 201 193 true 20 false 194 true 186 true 187 true 205
+driver 295 1 201 193 true 27 true 28 true 121 true 122 true 205
+driver 296 1 201 193 true 27 true 28 false 121 true 122 true 205
+driver 297 1 201 197 true 198 true 199 true 205
+driver 298 1 201 197 true 145 true 2 true 205
+driver 299 1 201 197 true 0 true 1 true 2 true 205
+driver 300 1 201 197 true 0 false 1 true 2 true 205
+driver 301 1 201 197 true 0 true 190 true 134 true 205
+driver 302 1 201 197 true 0 false 190 true 134 true 205
+driver 303 1 201 197 true 198 true 64 true 205
+driver 304 3 203 198 true 199 true 3 true 207
+driver 305 3 203 198 true 64 true 3 true 207

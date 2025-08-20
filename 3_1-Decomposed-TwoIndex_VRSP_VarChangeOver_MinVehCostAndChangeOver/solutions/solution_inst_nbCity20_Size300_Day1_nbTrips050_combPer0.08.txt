@@ -1,0 +1,34 @@
+//instance
+//nbCities:20; nbDepots:4; size:300 300;nbTrips:50;nbCombinedTrips2;planningHorizon:0-1440;maxDriving:540;maxWorking:720
+//instance
+nbCities:20; nbDepots:4; size:300 300;nbTrips:50;nbCombinedTrips2;planningHorizon:0-1440;maxDriving:540;maxWorking:720
+//nbVehicles in the solution 
+10
+//nbDrivers in the solution 
+11
+//total cost of the solution (not true and we don't care here which will re-decide by three index model)
+1077350.0
+//vehicle routes in the solution: idVehicle, nbTrips, idStDepot, [idTrips], idEnDepot
+vehicle 0 0 4 0 9 10 11 12 0
+vehicle 1 1 7 0 42 43 21 0 1 2 3 3
+vehicle 2 2 5 1 37 38 39 40 41 1
+vehicle 3 3 7 1 48 49 27 28 29 30 31 1
+vehicle 4 4 5 2 13 14 15 16 17 2
+vehicle 5 5 6 2 18 19 20 21 44 45 0
+vehicle 6 6 4 2 23 24 25 26 2
+vehicle 7 7 2 3 0 22 2
+vehicle 8 8 7 3 4 5 32 33 34 35 36 3
+vehicle 9 9 5 3 46 47 6 7 8 3
+//driver schedule in the solution: idDriver, nbTrips, idStDepot, [idTrips]
+driver 0 0 2 1 48 true 49 true
+driver 1 1 4 2 23 true 24 true 25 true 26 true
+driver 2 2 7 3 4 true 5 true 32 true 33 true 34 true 35 true 36 true
+driver 3 3 4 3 0 true 1 true 2 true 3 true
+driver 4 4 6 2 18 true 19 true 20 true 21 false 0 false 22 true
+driver 5 5 5 0 42 true 43 true 21 true 44 true 45 true
+driver 6 6 5 1 37 true 38 true 39 true 40 true 41 true
+driver 7 7 4 0 9 true 10 true 11 true 12 true
+driver 8 8 5 1 27 true 28 true 29 true 30 true 31 true
+driver 9 9 5 2 13 true 14 true 15 true 16 true 17 true
+driver 10 10 5 3 46 true 47 true 6 true 7 true 8 true
+

@@ -1,0 +1,71 @@
+//instance
+//nbCities:5; nbDepots:2; size:180 180;nbTrips:200;nbCombinedTrips6;planningHorizon:0-2880;maxDriving:540;maxWorking:720
+//nbVehicles in the solution 
+//13
+//nbDrivers in the solution 
+//29
+//total cost of the solution (not true and we don't care here which will re-decide by three index model)
+//1618309.0
+//vehicle routes in the solution: idVehicle, nbTrips, idStDepot, [idTrips], idEnDepot
+vehicle 0 6 0 19 20 89 90 91 86 0
+vehicle 1 5 0 27 28 29 30 31 1
+vehicle 2 17 0 80 81 82 83 84 85 92 93 50 69 70 71 120 44 195 196 197 0
+vehicle 3 12 0 111 123 36 44 198 199 165 166 167 168 169 170 0
+vehicle 4 17 0 121 122 116 117 118 119 2 3 4 16 17 18 54 55 56 99 100 0
+vehicle 5 8 0 153 154 155 156 157 158 113 114 0
+vehicle 6 22 0 171 172 173 174 175 176 177 45 46 47 48 49 5 6 7 8 9 10 11 12 13 14 1
+vehicle 7 21 1 25 26 109 110 67 30 112 124 125 127 128 129 130 131 60 61 136 137 138 65 66 1
+vehicle 8 20 1 72 73 88 75 76 77 78 24 50 178 179 15 4 146 147 40 41 12 42 43 1
+vehicle 9 12 1 87 74 21 22 23 79 32 33 34 35 180 181 1
+vehicle 10 21 1 101 102 103 104 105 106 107 108 126 192 134 135 62 7 63 96 148 149 150 151 152 1
+vehicle 11 17 1 115 68 94 51 52 53 37 38 190 183 0 1 95 64 39 97 98 0
+vehicle 12 28 1 139 140 141 142 143 144 145 186 187 188 189 182 191 184 185 132 133 193 194 159 160 161 162 163 164 57 58 59 0
+//driver schedule in the solution: idDriver, nbTrips, idStDepot, [idTrips]
+driver 0 8 1 101 true 102 true 103 true 104 true 105 true 106 true 107 true 108 true
+driver 1 9 1 72 true 73 true 88 true 75 true 76 true 77 true 78 true 24 true 94 false
+driver 2 8 0 95 true 64 true 39 true 97 true 98 true 57 true 58 true 59 true
+driver 3 6 0 121 true 122 true 116 true 117 true 118 true 119 true
+driver 4 8 0 153 true 154 true 155 true 156 true 157 true 158 true 113 true 114 true
+driver 5 9 1 37 true 38 true 190 true 183 true 0 true 1 true 2 true 3 true 4 false
+driver 6 5 0 15 true 4 true 16 true 17 true 18 true
+driver 7 8 0 80 true 81 true 82 true 83 true 84 true 85 true 92 true 93 true
+driver 8 8 0 195 true 196 true 197 true 54 true 55 true 56 true 99 true 100 true
+driver 9 6 0 165 true 166 true 167 true 168 true 169 true 170 true
+driver 10 7 1 25 true 26 true 109 true 110 true 67 true 30 false 31 true
+driver 11 10 1 5 true 6 true 7 true 63 true 96 true 148 true 149 true 150 true 151 true 152 true
+driver 12 7 1 146 true 147 true 40 true 41 true 151 false 13 true 14 true
+driver 13 8 0 27 true 28 true 29 true 30 true 112 true 124 true 125 true 126 true
+driver 14 6 0 19 true 20 true 89 true 90 true 91 true 86 true
+driver 15 4 1 186 true 187 true 188 true 189 true
+driver 16 7 1 60 true 61 true 136 true 137 true 138 true 65 true 66 true
+driver 17 5 0 192 true 134 true 135 true 62 true 197 false
+driver 18 7 1 139 true 140 true 141 true 142 true 143 true 144 true 145 true
+driver 19 9 1 87 true 74 true 21 true 22 true 23 true 79 true 32 true 33 true 34 true
+driver 20 8 0 50 true 69 true 70 true 71 true 120 true 44 true 198 true 199 true
+driver 21 7 1 8 true 9 true 10 true 11 true 12 true 42 true 43 true
+driver 22 5 1 127 true 128 true 129 true 130 true 131 true
+driver 23 6 0 111 true 123 true 124 false 125 false 178 true 179 true
+driver 24 6 1 115 true 68 true 94 true 51 true 52 true 53 true
+driver 25 8 1 35 true 36 true 44 false 45 true 46 true 47 true 48 true 49 true
+driver 26 6 0 159 true 160 true 161 true 162 true 163 true 164 true
+driver 27 10 0 180 true 181 true 182 true 191 true 184 true 185 true 132 true 133 true 193 true 194 true
+driver 28 7 0 171 true 172 true 173 true 174 true 175 true 176 true 177 true
+//driver changeover part: idDriver idFirstTrip idSecondTrip
+changeOver 1 24 94
+changeOver 2 98 57
+changeOver 5 1 2
+changeOver 5 3 4
+changeOver 8 197 54
+changeOver 10 30 31
+changeOver 10 67 30
+changeOver 12 41 151
+changeOver 12 151 13
+changeOver 13 125 126
+changeOver 17 62 197
+changeOver 23 123 124
+changeOver 23 125 178
+changeOver 25 35 36
+changeOver 25 36 44
+changeOver 25 44 45
+changeOver 27 181 182
+

@@ -1,0 +1,58 @@
+//instance
+nbCities:20; nbDepots:4; size:300 300;nbTrips:100;nbCombinedTrips6;planningHorizon:0-1440;maxDriving:540;maxWorking:720
+//nbVehicles in the solution
+20
+//nbDrivers in the solution
+20
+//total cost of the solution
+2143892.0
+//vehicle routes in the solution: idVehicle, nbTrips, idStDepot, [idTrips], idEnDepot
+vehicle 0 6 3 63 64 65 66 67 68 3
+vehicle 1 6 3 46 47 48 49 50 51 3
+vehicle 2 2 2 23 87 0
+vehicle 3 5 1 27 28 29 30 62 1
+vehicle 4 5 1 37 38 39 56 57 1
+vehicle 5 5 3 32 33 34 35 36 3
+vehicle 6 6 3 92 93 94 95 96 97 3
+vehicle 7 6 1 52 53 54 55 40 41 1
+vehicle 8 6 2 18 19 20 21 0 22 2
+vehicle 9 5 1 74 14 15 16 17 2
+vehicle 10 5 0 42 43 21 44 45 0
+vehicle 11 3 1 24 25 26 2
+vehicle 12 6 2 81 82 83 84 85 86 2
+vehicle 13 5 2 69 70 71 72 73 2
+vehicle 14 8 1 58 59 60 61 75 55 76 77 1
+vehicle 15 1 2 98 3
+vehicle 16 12 3 4 5 6 7 8 99 13 14 88 89 90 91 1
+vehicle 17 4 3 0 1 2 3 3
+vehicle 18 4 0 9 10 11 12 0
+vehicle 19 6 0 78 79 80 61 30 31 1
+//driver schedules in the solution: idDriver, nbTrips, idStDepot, [idTrips]
+driver 0 5 3 4 true 5 true 6 true 7 true 8 true
+driver 1 6 3 63 true 64 true 65 true 66 true 67 true 68 true
+driver 2 3 0 78 true 79 true 80 true
+driver 3 4 3 0 true 1 true 2 true 3 true
+driver 4 4 0 9 true 10 true 11 true 12 true
+driver 5 4 2 23 true 24 true 25 true 26 true
+driver 6 5 1 27 true 28 true 29 true 30 true 62 true
+driver 7 5 3 32 true 33 true 34 true 35 true 36 true
+driver 8 5 1 37 true 38 true 39 true 56 true 57 true
+driver 9 5 0 42 true 43 true 21 true 44 true 45 true
+driver 10 8 1 74 true 14 true 88 true 89 true 90 true 91 true 40 true 41 true
+driver 11 4 1 87 true 14 false 15 false 31 true
+driver 12 7 2 98 true 99 true 13 true 14 false 15 true 16 true 17 true
+driver 13 6 2 18 true 19 true 20 true 21 false 0 false 22 true
+driver 14 4 1 52 true 53 true 54 true 55 false
+driver 15 8 1 58 true 59 true 60 true 61 true 75 true 55 true 76 true 77 true
+driver 16 5 2 69 true 70 true 71 true 72 true 73 true
+driver 17 6 2 81 true 82 true 83 true 84 true 85 true 86 true
+driver 18 6 3 46 true 47 true 48 true 49 true 50 true 51 true
+driver 19 6 3 92 true 93 true 94 true 95 true 96 true 97 true
+//combine parts: idTrip  idDrivingDriver idLeadingVehicle
+combine 0 3 17
+combine 14 10 16
+combine 21 9 10
+combine 30 6 3
+combine 55 15 14
+combine 61 15 14
+

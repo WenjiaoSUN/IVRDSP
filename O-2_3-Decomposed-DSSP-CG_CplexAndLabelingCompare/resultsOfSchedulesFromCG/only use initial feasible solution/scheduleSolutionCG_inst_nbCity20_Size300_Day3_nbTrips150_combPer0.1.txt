@@ -1,0 +1,53 @@
+//instance 22 nbCities:20; nbDepots:4; size:300 300;nbTrips:150;nbCombinedTrips1;planningHorizon:0-4320;maxDriving:540;maxWorking:720;
+//nbNodes 160, nbArcs: 488, maxPerCombined: 0.1, nbDriverAvailable: 54; 
+//The minimum cost is: 191118.0// The elapsed time is: 9.432 sec
+//Schedules: driver idDriver idDepot indexStarting tripWithWorkingStatus indexEnding 
+Driver 0 2 152 0 true 1 true 2 true 156
+Driver 1 1 151 8 true 9 true 10 true 155
+Driver 2 1 151 14 true 15 true 155
+Driver 3 3 153 16 true 17 true 18 true 157
+Driver 4 2 152 22 true 23 true 24 true 25 true 156
+Driver 5 2 152 26 true 27 true 28 true 156
+Driver 6 0 150 29 true 30 true 154
+Driver 7 2 152 35 true 36 true 37 true 156
+Driver 8 0 150 38 true 39 true 40 true 154
+Driver 9 2 152 41 true 42 true 156
+Driver 10 2 152 46 true 47 true 48 true 156
+Driver 11 3 153 49 true 50 true 51 true 157
+Driver 12 3 153 52 true 53 true 54 true 157
+Driver 13 1 151 55 true 56 true 155
+Driver 14 2 152 57 true 58 true 59 true 60 true 156
+Driver 15 0 150 63 true 64 true 154
+Driver 16 1 151 65 true 66 true 67 true 155
+Driver 17 1 151 68 true 69 true 155
+Driver 18 0 150 70 true 71 true 72 true 154
+Driver 19 3 153 79 true 80 true 81 true 157
+Driver 20 2 152 82 true 83 true 156
+Driver 21 2 152 84 true 85 true 86 true 87 true 156
+Driver 22 1 151 88 true 89 true 90 true 155
+Driver 23 2 152 91 true 92 true 93 true 156
+Driver 24 3 153 94 true 95 true 96 true 157
+Driver 25 0 150 97 true 98 true 154
+Driver 26 0 150 99 true 100 true 154
+Driver 27 0 150 103 true 104 true 154
+Driver 28 3 153 105 true 106 true 107 true 157
+Driver 29 2 152 108 true 109 true 110 true 156
+Driver 30 2 152 113 true 114 true 115 true 156
+Driver 31 0 150 119 true 120 true 121 true 122 true 154
+Driver 32 3 153 126 true 127 true 128 true 129 true 157
+Driver 33 2 152 130 true 131 true 156
+Driver 34 1 151 132 true 133 true 155
+Driver 35 0 150 137 true 138 true 139 true 154
+Driver 36 2 152 142 true 143 true 144 true 156
+Driver 37 1 151 145 true 146 true 155
+Driver 38 0 150 111 true 112 true 3 true 73 false 74 false 154
+Driver 39 3 153 4 true 5 true 75 true 157
+Driver 40 2 152 147 true 148 true 149 true 11 true 12 true 13 true 156
+Driver 41 3 153 6 true 7 true 43 true 44 true 45 true 157
+Driver 42 3 153 140 true 141 true 73 true 74 true 75 false 157
+Driver 43 2 152 19 true 20 true 21 true 76 true 77 true 78 true 156
+Driver 44 1 151 31 true 32 true 33 true 34 true 134 true 135 true 136 true 155
+Driver 45 1 151 101 true 102 true 116 true 117 true 118 true 155
+Driver 46 0 150 61 true 26 false 62 true 123 true 124 true 125 true 154
+
+

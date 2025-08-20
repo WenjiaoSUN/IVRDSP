@@ -1,0 +1,212 @@
+//instance
+//nbCities:10; nbDepots:3; size:240 240;nbTrips:300;nbCombinedTrips68;planningHorizon:0-1440;maxDriving:540;maxWorking:720
+//nbVehicles in the solution 
+//64
+//nbDrivers in the solution 
+//65
+//total cost of the solution (not true and we don't care here which will re-decide by three index model)
+//6909146.0
+//vehicle routes in the solution: idVehicle, nbTrips, idStDepot, [idTrips], idEnDepot
+vehicle 0 7 0 12 214 72 73 141 267 268 0
+vehicle 1 10 0 25 26 116 79 159 160 3 4 41 42 2
+vehicle 2 4 0 29 30 31 32 0
+vehicle 3 8 0 33 34 43 23 24 13 14 203 2
+vehicle 4 4 0 67 68 120 121 0
+vehicle 5 4 0 71 72 180 220 2
+vehicle 6 2 0 105 133 0
+vehicle 7 9 0 105 280 281 109 110 111 151 152 153 0
+vehicle 8 10 0 112 55 56 57 58 39 40 127 128 129 1
+vehicle 9 3 0 119 44 52 0
+vehicle 10 4 0 143 51 45 46 2
+vehicle 11 2 0 165 277 1
+vehicle 12 5 0 178 252 140 94 95 0
+vehicle 13 4 0 178 288 140 180 0
+vehicle 14 5 0 187 188 189 103 104 1
+vehicle 15 8 0 204 193 31 89 90 91 173 174 2
+vehicle 16 5 0 213 197 298 299 122 2
+vehicle 17 4 0 221 226 227 256 0
+vehicle 18 7 0 229 230 242 150 111 163 98 0
+vehicle 19 5 0 232 27 28 154 190 0
+vehicle 20 2 0 235 59 1
+vehicle 21 5 0 238 214 215 216 217 0
+vehicle 22 5 0 244 245 192 193 194 1
+vehicle 23 6 0 255 202 2 48 49 50 1
+vehicle 24 5 0 263 101 102 262 205 0
+vehicle 25 6 1 0 1 2 48 123 124 1
+vehicle 26 3 1 0 1 87 1
+vehicle 27 10 1 19 20 240 241 231 265 266 134 41 92 1
+vehicle 28 2 1 47 106 0
+vehicle 29 5 1 47 212 223 3 4 1
+vehicle 30 8 1 60 138 130 139 15 16 17 18 1
+vehicle 31 4 1 84 85 36 37 0
+vehicle 32 3 1 100 196 197 2
+vehicle 33 10 1 107 108 192 228 38 162 207 224 142 225 1
+vehicle 34 6 1 137 138 130 139 69 70 0
+vehicle 35 6 1 146 34 200 201 202 87 1
+vehicle 36 9 1 167 35 189 118 38 162 236 237 99 2
+vehicle 37 6 1 191 108 246 96 171 254 1
+vehicle 38 10 1 210 43 211 24 181 182 144 123 249 250 1
+vehicle 39 6 1 251 252 184 90 185 186 2
+vehicle 40 8 1 257 20 258 259 179 170 171 293 1
+vehicle 41 3 1 261 86 79 1
+vehicle 42 8 1 273 11 61 62 80 81 82 83 2
+vehicle 43 4 1 278 279 282 14 1
+vehicle 44 7 1 291 260 125 126 134 135 136 1
+vehicle 45 4 1 294 276 219 73 0
+vehicle 46 6 1 297 117 118 292 97 164 2
+vehicle 47 9 2 5 6 7 8 9 247 126 224 142 2
+vehicle 48 4 2 5 222 272 113 0
+vehicle 49 5 2 10 75 76 77 78 2
+vehicle 50 4 2 21 22 66 206 1
+vehicle 51 8 2 63 64 36 65 13 120 155 156 0
+vehicle 52 6 2 74 11 93 239 110 166 0
+vehicle 53 9 2 114 147 199 179 170 253 172 208 209 2
+vehicle 54 11 2 157 158 115 116 148 149 88 131 132 53 54 2
+vehicle 55 4 2 161 58 144 145 0
+vehicle 56 2 2 175 37 0
+vehicle 57 4 2 195 76 101 264 0
+vehicle 58 7 2 198 147 199 233 234 176 177 2
+vehicle 59 4 2 218 219 283 284 0
+vehicle 60 8 2 271 274 158 115 168 169 248 183 1
+vehicle 61 5 2 275 276 295 283 296 1
+vehicle 62 6 2 285 227 286 289 290 217 0
+vehicle 63 5 2 287 269 270 150 243 2
+//driver schedule in the solution: idDriver, nbTrips, idStDepot, [idTrips]
+driver 0 5 2 10 true 75 true 76 true 77 true 78 true
+driver 1 3 2 74 true 11 false 238 true
+driver 2 3 0 119 true 44 true 52 true
+driver 3 4 2 184 false 90 false 185 true 186 true
+driver 4 3 2 271 true 11 false 12 true
+driver 5 5 0 187 true 188 true 189 false 103 false 106 true
+driver 6 6 0 244 true 245 true 192 true 228 true 110 false 121 true
+driver 7 7 0 232 true 158 false 275 true 276 true 295 true 283 true 284 true
+driver 8 6 0 93 true 239 true 110 true 111 true 163 true 98 true
+driver 9 6 2 258 true 259 true 179 true 140 false 180 true 220 true
+driver 10 7 0 221 false 198 true 147 true 7 true 8 true 9 true 247 true
+driver 11 6 1 191 true 108 true 246 true 96 true 171 true 293 true
+driver 12 9 1 55 true 56 true 57 true 58 true 39 true 40 true 127 true 128 true 129 true
+driver 13 6 0 105 true 280 true 281 true 109 true 110 false 166 true
+driver 14 7 2 148 true 149 true 88 true 131 true 132 true 53 true 54 true
+driver 15 5 0 67 true 68 true 120 true 155 true 156 true
+driver 16 7 2 114 true 34 false 35 true 189 true 103 true 104 true 122 true
+driver 17 5 0 255 true 202 true 87 true 69 true 70 true
+driver 18 6 0 112 true 297 true 214 true 215 true 216 true 217 true
+driver 19 6 0 71 true 72 true 73 true 141 true 267 true 268 true
+driver 20 5 0 33 true 34 true 200 true 201 true 256 true
+driver 21 3 0 263 true 101 true 264 true
+driver 22 7 1 47 true 212 true 223 true 48 false 123 false 249 true 250 true
+driver 23 7 1 291 true 260 true 125 true 126 true 134 true 135 true 136 true
+driver 24 4 1 278 true 279 true 282 true 277 false
+driver 25 6 1 60 true 274 true 158 true 115 true 168 true 169 true
+driver 26 5 0 178 true 288 true 140 true 94 true 95 true
+driver 27 4 1 137 true 138 true 130 true 139 true
+driver 28 8 1 251 true 252 true 140 false 94 false 15 true 16 true 17 true 18 true
+driver 29 5 1 167 true 218 true 219 true 283 false 296 true
+driver 30 4 0 213 true 231 true 265 true 145 true
+driver 31 5 1 257 true 20 true 240 true 241 true 169 false
+driver 32 7 1 261 true 86 true 79 true 159 true 160 true 3 true 127 false
+driver 33 3 0 29 true 30 true 205 true
+driver 34 5 2 285 true 227 true 286 true 289 true 290 true
+driver 35 5 2 184 true 90 true 91 true 173 true 174 true
+driver 36 3 2 195 true 196 false 197 false
+driver 37 6 1 0 true 1 true 2 true 48 true 49 true 50 true
+driver 38 8 2 21 true 22 true 23 true 24 true 80 true 81 true 82 true 83 true
+driver 39 5 1 133 true 126 false 134 false 41 false 92 true
+driver 40 4 1 207 true 224 true 142 true 225 true
+driver 41 5 2 38 true 162 true 236 true 237 true 99 true
+driver 42 7 2 115 false 116 true 117 true 118 true 292 true 97 true 164 true
+driver 43 7 2 63 true 64 true 36 true 65 true 13 true 14 true 203 true
+driver 44 6 2 157 true 199 true 233 true 234 true 176 true 177 true
+driver 45 4 0 25 true 222 true 272 true 113 true
+driver 46 4 1 273 true 11 true 61 true 62 true
+driver 47 5 2 161 true 266 true 4 true 41 true 42 true
+driver 48 5 2 170 true 253 true 172 true 208 true 209 true
+driver 49 6 0 25 false 26 true 27 true 28 true 154 true 190 true
+driver 50 5 2 287 true 269 true 270 true 150 true 243 true
+driver 51 6 1 210 true 43 true 211 true 281 false 66 true 206 true
+driver 52 4 1 84 true 85 true 78 false 79 false
+driver 53 3 1 248 true 123 true 124 true
+driver 54 5 1 19 true 20 false 258 false 165 true 277 true
+driver 55 5 0 221 true 226 true 34 false 175 true 37 true
+driver 56 4 0 204 true 193 true 194 true 32 true
+driver 57 6 1 107 true 102 true 262 true 31 true 89 true 254 true
+driver 58 5 1 100 true 196 true 197 true 298 true 299 true
+driver 59 2 1 294 true 22 false
+driver 60 4 1 181 true 182 true 144 true 183 true
+driver 61 7 2 5 true 6 true 7 false 8 false 235 true 45 true 46 true
+driver 62 3 0 229 true 230 true 242 true
+driver 63 6 0 143 true 51 true 59 true 151 true 152 true 153 true
+driver 64 3 1 146 true 34 false 43 false
+//driver changeover part: idDriver idFirstTrip idSecondTrip
+changeOver 1 11 238
+changeOver 1 74 11
+changeOver 3 90 185
+changeOver 4 11 12
+changeOver 4 271 11
+changeOver 5 103 106
+changeOver 5 188 189
+changeOver 6 110 121
+changeOver 6 228 110
+changeOver 7 158 275
+changeOver 7 232 158
+changeOver 9 140 180
+changeOver 9 179 140
+changeOver 10 147 7
+changeOver 10 221 198
+changeOver 13 109 110
+changeOver 13 110 166
+changeOver 16 34 35
+changeOver 16 104 122
+changeOver 16 114 34
+changeOver 17 87 69
+changeOver 18 112 297
+changeOver 18 297 214
+changeOver 20 201 256
+changeOver 22 123 249
+changeOver 22 223 48
+changeOver 24 282 277
+changeOver 25 60 274
+changeOver 28 94 15
+changeOver 28 252 140
+changeOver 29 167 218
+changeOver 29 219 283
+changeOver 29 283 296
+changeOver 30 213 231
+changeOver 30 265 145
+changeOver 31 241 169
+changeOver 32 3 127
+changeOver 33 30 205
+changeOver 36 195 196
+changeOver 38 22 23
+changeOver 38 24 80
+changeOver 39 41 92
+changeOver 39 133 126
+changeOver 42 115 116
+changeOver 42 116 117
+changeOver 44 157 199
+changeOver 45 25 222
+changeOver 47 161 266
+changeOver 47 266 4
+changeOver 49 25 26
+changeOver 49 26 27
+changeOver 51 211 281
+changeOver 51 281 66
+changeOver 52 85 78
+changeOver 53 248 123
+changeOver 54 19 20
+changeOver 54 258 165
+changeOver 55 34 175
+changeOver 55 226 34
+changeOver 56 194 32
+changeOver 57 89 254
+changeOver 57 107 102
+changeOver 57 262 31
+changeOver 59 294 22
+changeOver 60 144 183
+changeOver 61 6 7
+changeOver 61 8 235
+changeOver 61 235 45
+changeOver 63 51 59
+changeOver 63 59 151
+changeOver 64 146 34
+

@@ -1,0 +1,48 @@
+//instance 23 nbCities:5; nbDepots:2; size:180 180;nbTrips:250;nbCombinedTrips37;planningHorizon:0-1440;maxDriving:540;maxWorking:720;
+//nbNodes 256, nbArcs: 5606, maxPerCombined: 0.15, nbDriverAvailable: 47, solution gap: 20.681094987701638; 
+//The final integer value is: 177244.0//The elapsed time is: 715.0 sec//Total time in milli second of labeling algorithm solving pricing problem: 0.0 milli sec//Total time in milli second of labeling algorithm solving pricing problem: 299996.0 milli sec
+//Schedules: driver idDriver idDepot indexStarting tripWithWorkingStatus indexEnding 
+driver 0 0 250 195 true 196 true 197 true 198 true 199 true 200 true 201 true 252
+driver 1 0 250 6 true 7 true 229 true 252
+driver 2 1 251 23 false 24 false 35 true 253
+driver 3 1 251 23 true 24 true 140 true 141 true 253
+driver 4 0 250 75 true 27 true 5 true 252
+driver 5 1 251 79 true 80 true 33 true 253
+driver 6 1 251 110 true 99 false 253
+driver 7 1 251 121 true 122 true 207 true 226 true 253
+driver 8 0 250 125 true 114 true 218 true 252
+driver 9 1 251 130 true 161 true 7 false 253
+driver 10 0 250 153 true 190 true 118 true 252
+driver 11 0 250 171 true 167 true 168 true 252
+driver 12 1 251 189 true 154 true 1 true 2 false 253
+driver 13 1 251 215 true 193 true 206 true 253
+driver 14 1 251 65 true 100 true 101 true 3 true 37 false 38 true 115 true 52 true 253
+driver 15 1 251 71 true 50 true 113 true 37 true 107 true 62 true 108 true 109 true 253
+driver 16 0 250 158 true 85 true 93 true 76 true 29 true 78 true 21 true 22 true 252
+driver 17 1 251 202 true 203 true 89 true 2 true 92 true 53 true 137 true 219 true 48 true 253
+driver 18 1 251 106 true 126 false 161 false 162 false 15 true 253
+driver 19 0 250 222 true 223 true 136 true 17 true 18 true 186 true 56 true 57 true 58 true 252
+driver 20 1 251 65 false 34 true 25 true 26 true 27 false 76 false 10 false 220 true 221 true 253
+driver 21 0 250 169 true 170 true 13 true 126 true 127 true 252
+driver 22 1 251 30 true 31 false 98 false 245 true 246 true 247 true 90 true 156 true 68 true 253
+driver 23 1 251 97 true 31 true 32 true 88 true 204 true 205 true 157 true 253
+driver 24 1 251 144 true 242 false 183 true 225 true 236 true 227 true 228 true 11 true 12 true 253
+driver 25 0 250 165 true 166 true 70 true 117 true 84 true 159 true 178 true 252
+driver 26 0 250 40 true 98 true 83 true 99 true 230 true 139 true 191 true 141 false 67 true 214 true 252
+driver 27 1 251 65 false 66 true 101 false 112 true 72 true 243 true 244 true 179 true 77 true 148 true 149 true 253
+driver 28 0 250 81 true 103 true 104 true 184 true 162 true 163 true 252
+driver 29 1 251 44 true 45 true 82 true 8 true 9 true 10 true 55 true 96 true 253
+driver 30 0 250 132 true 133 true 134 true 205 false 194 true 217 true 208 true 28 true 123 true 252
+driver 31 0 250 232 true 43 true 145 true 143 true 179 false 180 true 181 true 182 true 252
+driver 32 1 251 233 true 234 true 4 true 14 true 94 true 95 true 187 true 188 true 253
+driver 33 0 250 237 true 238 true 231 true 102 true 241 false 242 false 73 false 160 true 61 false 131 true 252
+driver 34 0 250 248 true 249 true 174 true 175 true 213 true 46 true 47 true 119 true 120 true 252
+driver 35 1 251 69 true 41 true 42 true 59 true 141 false 142 true 146 true 147 true 253
+driver 36 0 250 36 true 49 true 192 true 60 true 61 true 39 true 252
+driver 37 0 250 224 true 235 true 185 true 19 true 20 true 21 false 116 true 252
+driver 38 0 250 209 true 210 true 138 true 239 true 240 true 241 true 242 true 73 true 86 true 252
+driver 39 1 251 164 true 87 true 64 true 172 true 173 true 124 true 0 true 155 true 91 true 216 true 253
+driver 40 1 251 150 true 151 true 152 true 211 true 212 true 176 true 177 true 74 true 253
+driver 41 1 251 111 true 128 true 129 true 135 true 16 true 51 true 54 true 105 true 63 true 253
+
+

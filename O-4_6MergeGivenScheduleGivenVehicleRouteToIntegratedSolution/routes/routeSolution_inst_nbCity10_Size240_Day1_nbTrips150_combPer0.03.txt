@@ -1,0 +1,34 @@
+//instance
+//nbCities:10; nbDepots:3; size:240 240;nbTrips:150;nbCombinedTrips4;planningHorizon:0-1440;maxDriving:540;maxWorking:720
+//nbVehicles in the solution 
+//26
+//total cost of the vehicle route solution
+//2690940.0
+//vehicle routes in the solution: idVehicle, nbTrips, idStDepot, [idTrips], idEnDepot
+vehicle 0 7 0 12 91 92 15 16 17 145 1
+vehicle 1 6 0 25 26 27 28 66 67 2
+vehicle 2 11 0 33 34 43 23 24 13 44 45 46 83 84 2
+vehicle 3 6 0 98 99 100 101 144 18 1
+vehicle 4 8 0 115 116 117 135 136 137 53 54 2
+vehicle 5 5 0 148 142 143 102 103 1
+vehicle 6 3 1 0 81 82 2
+vehicle 7 5 1 13 124 74 75 76 0
+vehicle 8 9 1 19 20 146 147 1 2 3 128 129 1
+vehicle 9 6 1 47 2 127 4 41 42 2
+vehicle 10 7 1 55 56 57 58 39 40 4 1
+vehicle 11 5 1 60 11 61 62 149 0
+vehicle 12 3 1 68 69 52 0
+vehicle 13 6 1 85 86 87 132 133 134 2
+vehicle 14 8 1 96 97 29 30 31 93 94 95 2
+vehicle 15 5 1 110 111 112 113 114 1
+vehicle 16 1 1 126 2
+vehicle 17 5 1 131 88 89 90 32 0
+vehicle 18 7 2 5 6 7 8 9 38 59 1
+vehicle 19 4 2 10 11 123 14 1
+vehicle 20 6 2 21 22 138 139 140 141 1
+vehicle 21 5 2 35 36 37 73 125 0
+vehicle 22 3 2 63 64 65 0
+vehicle 23 8 2 77 78 79 80 51 70 71 72 1
+vehicle 24 8 2 118 119 120 121 122 48 49 50 1
+vehicle 25 7 2 130 104 105 106 107 108 109 1
+

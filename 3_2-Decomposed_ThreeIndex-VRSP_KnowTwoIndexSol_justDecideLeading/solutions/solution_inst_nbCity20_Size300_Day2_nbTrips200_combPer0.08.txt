@@ -1,0 +1,89 @@
+//instance
+nbCities:20; nbDepots:4; size:300 300;nbTrips:200;nbCombinedTrips12;planningHorizon:0-2880;maxDriving:540;maxWorking:720
+//nbVehicles in the solution
+24
+//nbDrivers in the solution
+41
+//total cost of the solution
+2761103.0
+//vehicle routes in the solution: idVehicle, nbTrips, idStDepot, [idTrips], idEnDepot
+vehicle 0 3 0 168 143 169 0
+vehicle 1 15 3 65 66 67 68 69 70 0 1 2 76 77 16 78 79 80 1
+vehicle 2 5 1 115 116 117 118 119 1
+vehicle 3 10 1 162 163 164 165 166 167 197 198 199 3 3
+vehicle 4 4 2 24 25 26 27 3
+vehicle 5 4 0 180 181 182 183 0
+vehicle 6 16 2 18 19 20 21 22 23 85 86 87 88 89 71 72 73 74 75 2
+vehicle 7 5 1 81 82 17 83 84 1
+vehicle 8 6 0 29 30 31 32 33 34 0
+vehicle 9 14 2 48 49 50 51 52 53 188 189 35 36 37 38 39 40 3
+vehicle 10 14 1 90 52 91 59 60 61 62 63 64 103 104 105 106 107 1
+vehicle 11 4 1 184 185 186 187 1
+vehicle 12 18 3 4 5 6 7 8 28 108 109 110 111 112 113 114 133 134 135 136 137 2
+vehicle 13 11 0 156 157 0 190 191 192 13 14 15 16 17 2
+vehicle 14 6 2 175 176 164 177 178 179 2
+vehicle 15 10 2 152 92 153 154 155 124 125 126 127 128 2
+vehicle 16 14 3 92 93 94 95 96 158 159 160 161 129 130 131 73 132 0
+vehicle 17 18 3 138 139 68 140 141 145 146 147 148 149 150 151 97 98 99 100 101 102 3
+vehicle 18 5 1 193 20 194 195 196 1
+vehicle 19 4 0 142 104 143 144 0
+vehicle 20 5 1 170 171 172 173 174 1
+vehicle 21 9 0 120 28 121 122 123 9 10 11 12 0
+vehicle 22 5 3 54 55 56 57 58 3
+vehicle 23 7 1 41 42 43 44 45 46 47 1
+//driver schedules in the solution: idDriver, nbTrips, idStDepot, [idTrips]
+driver 0 6 2 18 true 19 true 20 true 21 true 22 true 23 true
+driver 1 6 2 48 true 49 true 50 true 51 true 52 false 53 true
+driver 2 5 3 54 true 55 true 56 true 57 true 58 true
+driver 3 6 3 65 true 66 true 67 true 68 true 69 true 70 true
+driver 4 5 2 71 true 72 true 73 false 74 true 75 true
+driver 5 5 3 138 true 139 true 68 false 140 true 141 true
+driver 6 5 1 170 true 171 true 172 true 173 true 174 true
+driver 7 6 2 175 true 176 true 164 true 177 true 178 true 179 true
+driver 8 4 1 184 true 185 true 186 true 187 true
+driver 9 5 1 103 true 104 true 105 true 106 true 107 true
+driver 10 5 0 129 true 130 true 131 true 73 true 132 true
+driver 11 4 0 9 true 10 true 11 true 12 true
+driver 12 4 0 142 true 104 false 143 false 144 true
+driver 13 3 0 168 true 143 true 169 true
+driver 14 6 1 76 true 77 true 16 true 78 true 79 true 80 true
+driver 15 4 0 180 true 181 true 182 true 183 true
+driver 16 6 2 188 true 189 true 0 true 190 true 191 true 192 true
+driver 17 5 0 120 true 28 true 121 true 122 true 123 true
+driver 18 5 1 115 true 116 true 117 true 118 true 119 true
+driver 19 5 1 193 true 20 false 194 true 195 true 196 true
+driver 20 5 2 152 true 92 true 153 true 154 true 155 true
+driver 21 6 0 156 true 157 true 158 true 159 true 160 true 161 true
+driver 22 3 1 197 true 198 true 199 true
+driver 23 6 1 162 true 163 true 164 false 165 true 166 true 167 true
+driver 24 7 2 108 true 109 true 110 true 111 true 112 true 113 true 114 true
+driver 25 5 2 13 true 14 true 15 true 16 false 17 false
+driver 26 5 2 85 true 86 true 87 true 88 true 89 true
+driver 27 5 2 133 true 134 true 135 true 136 true 137 true
+driver 28 4 3 0 false 1 true 2 true 3 true
+driver 29 5 3 4 true 5 true 6 true 7 true 8 true
+driver 30 6 1 59 true 60 true 61 true 62 true 63 true 64 true
+driver 31 3 1 90 true 52 true 91 true
+driver 32 5 2 124 true 125 true 126 true 127 true 128 true
+driver 33 6 0 29 true 30 true 31 true 32 true 33 true 34 true
+driver 34 5 1 81 true 82 true 17 true 83 true 84 true
+driver 35 7 1 41 true 42 true 43 true 44 true 45 true 46 true 47 true
+driver 36 5 2 24 true 25 true 26 true 27 true 28 false
+driver 37 6 3 35 true 36 true 37 true 38 true 39 true 40 true
+driver 38 5 3 92 false 93 true 94 true 95 true 96 true
+driver 39 6 3 97 true 98 true 99 true 100 true 101 true 102 true
+driver 40 7 3 145 true 146 true 147 true 148 true 149 true 150 true 151 true
+//combine parts: idTrip  idDrivingDriver idLeadingVehicle
+combine 0 16 13
+combine 16 14 1
+combine 17 34 7
+combine 20 0 6
+combine 28 17 21
+combine 52 31 10
+combine 68 3 1
+combine 73 10 16
+combine 92 20 15
+combine 104 9 10
+combine 143 13 0
+combine 164 7 14
+

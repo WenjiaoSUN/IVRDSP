@@ -1,0 +1,48 @@
+//instance
+//nbCities:20; nbDepots:4; size:300 300;nbTrips:250;nbCombinedTrips0;planningHorizon:0-1440;maxDriving:540;maxWorking:720
+//nbVehicles in the solution 
+//40
+//total cost of the vehicle route solution
+//4137320.0
+//vehicle routes in the solution: idVehicle, nbTrips, idStDepot, [idTrips], idEnDepot
+vehicle 0 3 0 9 10 195 3
+vehicle 1 6 0 29 133 134 135 199 200 0
+vehicle 2 6 0 81 174 175 176 177 178 1
+vehicle 3 9 0 105 106 107 108 109 77 78 79 80 1
+vehicle 4 7 0 131 132 30 31 32 33 34 0
+vehicle 5 6 0 144 145 146 113 114 115 2
+vehicle 6 4 0 159 160 161 162 0
+vehicle 7 4 0 196 197 198 136 0
+vehicle 8 9 0 210 211 212 213 63 64 12 97 98 1
+vehicle 9 6 0 221 222 223 224 225 226 0
+vehicle 10 2 0 245 246 2
+vehicle 11 12 1 41 42 43 44 45 46 47 76 14 15 16 17 2
+vehicle 12 5 1 59 60 61 62 214 0
+vehicle 13 9 1 82 83 84 85 86 240 56 57 58 3
+vehicle 14 4 1 93 94 95 96 0
+vehicle 15 3 1 116 128 13 0
+vehicle 16 5 1 137 138 139 157 158 1
+vehicle 17 7 1 154 155 156 140 141 142 143 1
+vehicle 18 7 1 184 185 186 187 188 189 190 1
+vehicle 19 7 1 201 202 203 28 129 130 247 0
+vehicle 20 12 2 18 19 20 21 163 164 165 73 74 75 152 153 2
+vehicle 21 5 2 24 25 26 27 204 1
+vehicle 22 6 2 48 49 50 51 52 53 2
+vehicle 23 4 2 71 72 166 167 3
+vehicle 24 6 2 110 111 117 118 119 120 1
+vehicle 25 5 2 126 127 112 147 148 0
+vehicle 26 11 2 179 180 181 182 183 87 88 89 90 91 92 2
+vehicle 27 6 2 215 216 217 218 219 220 2
+vehicle 28 8 2 248 249 236 237 238 239 172 173 3
+vehicle 29 4 3 0 1 2 3 3
+vehicle 30 7 3 4 5 234 235 193 194 11 1
+vehicle 31 9 3 6 7 8 35 36 37 38 39 40 3
+vehicle 32 5 3 22 23 149 150 233 2
+vehicle 33 6 3 54 55 241 242 243 244 0
+vehicle 34 6 3 65 66 67 68 69 70 3
+vehicle 35 6 3 99 100 101 102 103 104 3
+vehicle 36 5 3 121 122 123 124 125 3
+vehicle 37 4 3 168 169 170 171 3
+vehicle 38 9 3 191 192 227 228 229 230 231 232 151 2
+vehicle 39 5 3 205 206 207 208 209 3
+
